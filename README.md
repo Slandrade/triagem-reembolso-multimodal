@@ -131,6 +131,17 @@ python relatorio/gerar_relatorio.py
 
 ---
 
+## Prints da aplicação
+
+As capturas reais da interface em execução (`app/app.py`) estão em `relatorio/prints/` e incorporadas ao [relatorio_final.pdf](relatorio/relatorio_final.pdf):
+
+- **Tratamento de erro (envio sem arquivo):** `relatorio/prints/tela_1_erro_sem_arquivo.png`
+- **Aprovação automática (`caso_01_alimentacao_ok.png`):** `relatorio/prints/tela_2_aprovacao_automatica.png`
+- **Revisão humana (`caso_07_data_futura.png`):** `relatorio/prints/tela_3_revisao_humana.png`
+- **Assistente multimodal com RAG, citações e fluxograma:** `relatorio/prints/tela_4_chat_rag_figuras.png`
+
+---
+
 ## Créditos e referências
 
 - Estrutura base de módulos (`src/cliente.py`, `src/config.py`, `src/contexto.py`, `src/ingestao.py`, `src/indice.py`, `src/rag.py`, `src/uso.py`) adaptada do repositório didático `projeto-multimodal` da disciplina de LLMs Multimodais (PUC Minas, Prof. Maurício Rodrigues da Silva).

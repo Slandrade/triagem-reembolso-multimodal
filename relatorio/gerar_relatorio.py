@@ -140,12 +140,19 @@ def gerar_pdf():
     cupom_ok = RAIZ / "dados" / "exemplos" / "caso_01_alimentacao_ok.png"
     cupom_erro = RAIZ / "dados" / "exemplos" / "caso_09_bebida_alcoolica.png"
 
+    legendas_telas = {
+        "tela_1_erro_sem_arquivo.png": "Tratamento de erro na interface: alerta claro (gr.Error) ao clicar em Analisar sem enviar comprovante.",
+        "tela_2_aprovacao_automatica.png": "Caso real aprovado automaticamente (caso_01_alimentacao_ok.png): imagem recebida, decisão, JSON validado e consumo.",
+        "tela_3_revisao_humana.png": "Caso encaminhado para revisão humana (caso_07_data_futura.png): aviso amarelo (gr.Warning) e motivo explícito (data no futuro).",
+        "tela_4_chat_rag_figuras.png": "Aba 2 (Assistente RAG, Memória e Voz): resposta com citações [1][2], fontes consultadas, painel de consumo e fluxograma recuperado.",
+    }
     bloco_telas = ""
     if telas:
-        for idx, t in enumerate(telas, 1):
+        for idx, t in enumerate(telas, 2):
+            leg = legendas_telas.get(t.name, f"Captura de tela da aplicação ({t.name}).")
             bloco_telas += (
-                f'<div class="fig"><img src="{t.as_posix()}" style="width:94%; border:1px solid #cbd5e1;"/>'
-                f'<div class="cap">Figura {idx + 1}: Captura de tela da aplicação ({t.name}).</div></div>'
+                f'<div class="fig"><img src="{t.name}" style="width:94%; border:1px solid #cbd5e1;"/>'
+                f'<div class="cap">Figura {idx}: {leg}</div></div>'
             )
     else:
         imgs_evidencia = []
@@ -226,7 +233,7 @@ def gerar_pdf():
 <p>A arquitetura separa estritamente a camada de interface (<code>app/app.py</code> em Gradio, duas abas) da camada de negócio (<code>src/</code>). Toda chamada a LLMs passa por <code>src/cliente.py</code>, que concentra retentativa com backoff exponencial, provedor reserva, cache e registro de consumo em <code>logs/uso.csv</code>. Na Aba 1 (<i>Triagem de Comprovantes</i>), a imagem/PDF é redimensionada por <code>src/midia.py</code> / <code>src/documentos.py</code>, extraída em formato estruturado via <b>Pydantic</b> (<code>src/esquemas.py</code>) e validada deterministicamente por <code>src/validacao.py</code>. Na Aba 2 (<i>Assistente com RAG, Memória e Voz</i>), áudios passam pelo Whisper (<code>src/audio.py</code>), a busca híbrida consulta o índice ChromaDB das políticas, o histórico aplica a estratégia <code>resumo</code> e a resposta chega em streaming com citações e figuras.</p>
 
 <div class="fig">
-  <img src="{arq_img.as_posix()}" style="width:98%; border:1px solid #cbd5e1;"/>
+  <img src="arquitetura.png" style="width:98%; border:1px solid #cbd5e1;"/>
   <div class="cap">Figura 1: Arquitetura modular do protótipo e fluxo de dados entre interface, regras, RAG e APIs.</div>
 </div>
 
@@ -286,8 +293,8 @@ def gerar_pdf():
 <p>Nas consultas ao vivo com geração e citações (busca híbrida, <code>k=4</code>), o sistema respondeu corretamente com citações exatas: <code>FOR-FIN-09 [1][4]</code> (literal), <code>R$ 250,00 [1][3]</code> (tabela), <code>Revisão do Gestor · COD. REV-G1 · 2 dias úteis [2]</code> (figura do fluxograma) e <i>"Não encontrei essa informação nos documentos."</i> para pergunta fora do acervo (preço de cafeteira), demonstrando controle de alucinação.</p>
 
 <div class="fig">
-  <img src="{graf_img.as_posix()}" style="width:96%; border:1px solid #cbd5e1;"/>
-  <div class="cap">Figura 3: Comparativo visual das métricas medidas na extração estruturada e no RAG multimodal.</div>
+  <img src="grafico_avaliacao.png" style="width:96%; border:1px solid #cbd5e1;"/>
+  <div class="cap">Figura 6: Comparativo visual das métricas medidas na extração estruturada e no RAG multimodal.</div>
 </div>
 
 <h2>5. Custos</h2>
@@ -334,7 +341,7 @@ def gerar_pdf():
 
     destino_pdf = PASTA_RELATORIO / "relatorio_final.pdf"
     tmp_pdf = PASTA_RELATORIO / "_relatorio_tmp.pdf"
-    story = fitz.Story(html=html)
+    story = fitz.Story(html=html, archive=fitz.Archive(str(PASTA_PRINTS)))
     writer = fitz.DocumentWriter(str(tmp_pdf))
     mediabox = fitz.paper_rect("a4")
     margem = 40
