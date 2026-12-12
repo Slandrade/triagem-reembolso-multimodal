@@ -1,0 +1,170 @@
+[
+  {
+    "id": 1,
+    "tipo": "literal",
+    "pergunta": "Qual é o código do formulário de declaração de extravio de comprovante?",
+    "fontes": [
+      {
+        "documento": "guia_prestacao_contas.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "FOR-FIN-09."
+  },
+  {
+    "id": 2,
+    "tipo": "literal",
+    "pergunta": "Qual é o prazo máximo em dias corridos para solicitar o reembolso após a emissão do cupom?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "30 dias corridos."
+  },
+  {
+    "id": 3,
+    "tipo": "literal",
+    "pergunta": "Qual é a tolerância de diferença aceita entre a soma dos itens e o valor total?",
+    "fontes": [
+      {
+        "documento": "guia_prestacao_contas.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "R$ 0,05."
+  },
+  {
+    "id": 4,
+    "tipo": "parafrase",
+    "pergunta": "Perdi a notinha do táxi da viagem, ainda consigo pedir o dinheiro de volta?",
+    "fontes": [
+      {
+        "documento": "guia_prestacao_contas.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "Sim, preenchendo o FOR-FIN-09 e anexando o extrato bancário ou do cartão, indo para revisão financeira."
+  },
+  {
+    "id": 5,
+    "tipo": "parafrase",
+    "pergunta": "Posso colocar uma cerveja do jantar com cliente no pedido de reembolso?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "Não, bebidas alcoólicas não são reembolsáveis em nenhuma hipótese."
+  },
+  {
+    "id": 6,
+    "tipo": "parafrase",
+    "pergunta": "Quando o dinheiro do reembolso aprovado cai na minha conta?",
+    "fontes": [
+      {
+        "documento": "guia_prestacao_contas.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "No 5º dia útil seguinte à aprovação."
+  },
+  {
+    "id": 7,
+    "tipo": "tabela",
+    "pergunta": "Qual é o teto de reembolso por comprovante para a categoria Transporte?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "R$ 250,00."
+  },
+  {
+    "id": 8,
+    "tipo": "tabela",
+    "pergunta": "Qual é o limite de reembolso por diária na categoria Hospedagem?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          1
+        ]
+      }
+    ],
+    "resposta": "R$ 600,00."
+  },
+  {
+    "id": 9,
+    "tipo": "tabela",
+    "pergunta": "Quem é o aprovador e qual o limite mensal do centro de custo CC-200?",
+    "fontes": [
+      {
+        "documento": "guia_prestacao_contas.pdf",
+        "paginas": [
+          2
+        ]
+      }
+    ],
+    "resposta": "Diretoria Técnica, com limite mensal de R$ 800,00."
+  },
+  {
+    "id": 10,
+    "tipo": "figura",
+    "pergunta": "No fluxograma da triagem, o que significa o selo amarelo e qual o código e prazo de análise?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          2
+        ]
+      }
+    ],
+    "resposta": "Revisão do Gestor, código REV-G1, prazo de 2 dias úteis."
+  },
+  {
+    "id": 11,
+    "tipo": "figura",
+    "pergunta": "Qual código aparece no selo vermelho do fluxograma e quando ocorre bloqueio imediato?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          2
+        ]
+      }
+    ],
+    "resposta": "Código BLOQ-03; ocorre por data futura, bebida alcoólica/cigarro ou documento ilegível."
+  },
+  {
+    "id": 12,
+    "tipo": "figura",
+    "pergunta": "Qual é o prazo da revisão financeira indicada em laranja (REV-F2) no fluxograma?",
+    "fontes": [
+      {
+        "documento": "politica_reembolso_corporativo.pdf",
+        "paginas": [
+          2
+        ]
+      }
+    ],
+    "resposta": "5 dias úteis."
+  }
+]

@@ -1,0 +1,276 @@
+{
+  "chunk_800": [
+    {
+      "modo": "hibrida",
+      "tipo": "TODAS",
+      "n": 12,
+      "acerto@1": 0.67,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.82
+    },
+    {
+      "modo": "lexica",
+      "tipo": "TODAS",
+      "n": 12,
+      "acerto@1": 0.67,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.82
+    },
+    {
+      "modo": "semantica",
+      "tipo": "TODAS",
+      "n": 12,
+      "acerto@1": 0.75,
+      "acerto@3": 0.92,
+      "acerto@5": 1.0,
+      "MRR": 0.84
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "figura",
+      "n": 3,
+      "acerto@1": 0.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.5
+    },
+    {
+      "modo": "lexica",
+      "tipo": "figura",
+      "n": 3,
+      "acerto@1": 0.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.5
+    },
+    {
+      "modo": "semantica",
+      "tipo": "figura",
+      "n": 3,
+      "acerto@1": 0.33,
+      "acerto@3": 0.67,
+      "acerto@5": 1.0,
+      "MRR": 0.58
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "literal",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "lexica",
+      "tipo": "literal",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "semantica",
+      "tipo": "literal",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "parafrase",
+      "n": 3,
+      "acerto@1": 0.67,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.78
+    },
+    {
+      "modo": "lexica",
+      "tipo": "parafrase",
+      "n": 3,
+      "acerto@1": 0.67,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.78
+    },
+    {
+      "modo": "semantica",
+      "tipo": "parafrase",
+      "n": 3,
+      "acerto@1": 0.67,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.78
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "tabela",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "lexica",
+      "tipo": "tabela",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "semantica",
+      "tipo": "tabela",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    }
+  ],
+  "chunk_300": [
+    {
+      "modo": "hibrida",
+      "tipo": "TODAS",
+      "n": 12,
+      "acerto@1": 0.75,
+      "acerto@3": 0.92,
+      "acerto@5": 1.0,
+      "MRR": 0.83
+    },
+    {
+      "modo": "lexica",
+      "tipo": "TODAS",
+      "n": 12,
+      "acerto@1": 0.67,
+      "acerto@3": 0.83,
+      "acerto@5": 1.0,
+      "MRR": 0.78
+    },
+    {
+      "modo": "semantica",
+      "tipo": "TODAS",
+      "n": 12,
+      "acerto@1": 0.75,
+      "acerto@3": 0.83,
+      "acerto@5": 0.83,
+      "MRR": 0.78
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "figura",
+      "n": 3,
+      "acerto@1": 0.33,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 0.56
+    },
+    {
+      "modo": "lexica",
+      "tipo": "figura",
+      "n": 3,
+      "acerto@1": 0.0,
+      "acerto@3": 0.67,
+      "acerto@5": 1.0,
+      "MRR": 0.36
+    },
+    {
+      "modo": "semantica",
+      "tipo": "figura",
+      "n": 3,
+      "acerto@1": 0.33,
+      "acerto@3": 0.67,
+      "acerto@5": 0.67,
+      "MRR": 0.44
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "literal",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "lexica",
+      "tipo": "literal",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "semantica",
+      "tipo": "literal",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "parafrase",
+      "n": 3,
+      "acerto@1": 0.67,
+      "acerto@3": 0.67,
+      "acerto@5": 1.0,
+      "MRR": 0.75
+    },
+    {
+      "modo": "lexica",
+      "tipo": "parafrase",
+      "n": 3,
+      "acerto@1": 0.67,
+      "acerto@3": 0.67,
+      "acerto@5": 1.0,
+      "MRR": 0.75
+    },
+    {
+      "modo": "semantica",
+      "tipo": "parafrase",
+      "n": 3,
+      "acerto@1": 0.67,
+      "acerto@3": 0.67,
+      "acerto@5": 0.67,
+      "MRR": 0.67
+    },
+    {
+      "modo": "hibrida",
+      "tipo": "tabela",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "lexica",
+      "tipo": "tabela",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    },
+    {
+      "modo": "semantica",
+      "tipo": "tabela",
+      "n": 3,
+      "acerto@1": 1.0,
+      "acerto@3": 1.0,
+      "acerto@5": 1.0,
+      "MRR": 1.0
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+# Segredos: nunca no repositório
+.env
+
+# Ambiente virtual e cache do Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Saídas geradas e dados privados
+logs/
+dados/privados/
+dados/saidas/
+dados/indice/
+dados/meus_documentos/
+dados/minha_nota.jpg
+.modelos/
+.gradio/
+
+# Sistema operacional e editores
+.DS_Store
+Thumbs.db

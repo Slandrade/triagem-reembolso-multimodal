@@ -1,0 +1,60 @@
+{
+  "por_etiqueta": [
+    {
+      "etiqueta": "eval-extracao-v1",
+      "chamadas": 20,
+      "tok_entrada_medio": 1564.0,
+      "tok_saida_medio": 66.6,
+      "latencia_media_s": 16.256999999999998,
+      "custo_medio_usd": 0.0015174,
+      "custo_total_usd": 0.030348
+    },
+    {
+      "etiqueta": "eval-extracao-v2",
+      "chamadas": 22,
+      "tok_entrada_medio": 2710.9545454545455,
+      "tok_saida_medio": 65.63636363636364,
+      "latencia_media_s": 33.86409090909091,
+      "custo_medio_usd": 0.0024311363636363636,
+      "custo_total_usd": 0.053485
+    },
+    {
+      "etiqueta": "rag-figura",
+      "chamadas": 1,
+      "tok_entrada_medio": 1265.0,
+      "tok_saida_medio": 7.0,
+      "latencia_media_s": 29.88,
+      "custo_medio_usd": 0.000975,
+      "custo_total_usd": 0.000975
+    },
+    {
+      "etiqueta": "rag-hibrida",
+      "chamadas": 6,
+      "tok_entrada_medio": 1266.5,
+      "tok_saida_medio": 37.0,
+      "latencia_media_s": 56.48666666666667,
+      "custo_medio_usd": 0.0010886666666666668,
+      "custo_total_usd": 0.0065320000000000005
+    },
+    {
+      "etiqueta": "rag-juiz",
+      "chamadas": 3,
+      "tok_entrada_medio": 958.0,
+      "tok_saida_medio": 5.0,
+      "latencia_media_s": 46.26,
+      "custo_medio_usd": 0.0007373333333333333,
+      "custo_total_usd": 0.002212
+    }
+  ],
+  "cenario_mensal": {
+    "usuarios": 50,
+    "dias_uteis": 22,
+    "extracoes_mes": 300,
+    "perguntas_rag_mes": 4400,
+    "custo_medio_extracao_v2_usd": 0.002431,
+    "custo_medio_rag_usd": 0.000934,
+    "custo_mensal_extracao_usd": 0.7293,
+    "custo_mensal_rag_usd": 4.1081,
+    "custo_mensal_total_usd": 4.8375
+  }
+}
