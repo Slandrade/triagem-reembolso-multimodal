@@ -1,8 +1,10 @@
 # Assistente Multimodal de Triagem de Reembolso de Despesas Corporativas
 
-Prototipo de aplicação interativa multimodal desenvolvido como **Trabalho Orientado** da disciplina *Desenvolvimento de Aplicações Interativas com LLMs Multimodais* (Pós-Graduação em IA Generativa e Aplicações com LLMs — PUC Minas).
+Protótipo de aplicação interativa multimodal desenvolvido como **Trabalho Orientado** da disciplina *Desenvolvimento de Aplicações Interativas com LLMs Multimodais* (Pós-Graduação em IA Generativa e Aplicações com LLMs — PUC Minas).
 
-**Autor:** Silas Leandro de Andrade Souza (Matrícula: 1681159)
+**Autor:** Silas Leandro de Andrade Souza (Matrícula: 1681159)  
+**Repositório GitHub:** https://github.com/Slandrade/triagem-reembolso-multimodal  
+**Relatório técnico final (PDF):** [relatorio/relatorio_final.pdf](relatorio/relatorio_final.pdf)
 
 ---
 
@@ -60,7 +62,7 @@ triagem-reembolso-multimodal/
 ### 1. Clonar e preparar o ambiente virtual (Python 3.10+)
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
+git clone https://github.com/Slandrade/triagem-reembolso-multimodal.git
 cd triagem-reembolso-multimodal
 python -m venv .venv
 ```
@@ -77,9 +79,8 @@ pip install -r requirements.txt
 ### 2. Configurar as chaves de API
 
 Copie `.env.example` para `.env` e preencha `GROQ_API_KEY` e/ou `GEMINI_API_KEY`:
-```bash
-cp .env.example .env
-```
+- **Windows (PowerShell):** `Copy-Item .env.example .env`
+- **Linux/macOS:** `cp .env.example .env`
 *(Nunca versione o arquivo `.env` no Git — ele está listado no `.gitignore`.)*
 
 ### 3. Rodar a aplicação interativa
@@ -131,14 +132,24 @@ python relatorio/gerar_relatorio.py
 
 ---
 
-## Prints da aplicação
+## Arquitetura e prints da aplicação
 
-As capturas reais da interface em execução (`app/app.py`) estão em `relatorio/prints/` e incorporadas ao [relatorio_final.pdf](relatorio/relatorio_final.pdf):
+As capturas reais da interface em execução (`app/app.py`) e os diagramas estão em `relatorio/prints/` e incorporados ao [relatorio_final.pdf](relatorio/relatorio_final.pdf):
 
-- **Tratamento de erro (envio sem arquivo):** `relatorio/prints/tela_1_erro_sem_arquivo.png`
-- **Aprovação automática (`caso_01_alimentacao_ok.png`):** `relatorio/prints/tela_2_aprovacao_automatica.png`
-- **Revisão humana (`caso_07_data_futura.png`):** `relatorio/prints/tela_3_revisao_humana.png`
-- **Assistente multimodal com RAG, citações e fluxograma:** `relatorio/prints/tela_4_chat_rag_figuras.png`
+### Arquitetura do sistema
+![Arquitetura do sistema](relatorio/prints/arquitetura.png)
+
+### 1. Tratamento de erro na interface (envio sem arquivo)
+![Tratamento de erro na interface](relatorio/prints/tela_1_erro_sem_arquivo.png)
+
+### 2. Caso real — Aprovação automática (`caso_01_alimentacao_ok.png`)
+![Caso real aprovado automaticamente](relatorio/prints/tela_2_aprovacao_automatica.png)
+
+### 3. Caso encaminhado para Revisão humana (`caso_07_data_futura.png`)
+![Caso encaminhado para revisão humana](relatorio/prints/tela_3_revisao_humana.png)
+
+### 4. Assistente multimodal com RAG, citações, consumo e fluxograma recuperado
+![Assistente multimodal com RAG e figuras](relatorio/prints/tela_4_chat_rag_figuras.png)
 
 ---
 

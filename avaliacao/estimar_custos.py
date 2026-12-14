@@ -36,7 +36,7 @@ def main():
     print("=== Consumo real registrado em logs/uso.csv (excluindo hits de cache) ===")
     print(por_etiqueta.to_string(index=False))
 
-    # Cenário mensal explícito: 50 colaboradores, 4 envios de recibos/mês (200 extrações) + 10 dúvidas RAG/dia útil (22 dias)
+    # Cenário mensal explícito: 50 colaboradores, 6 envios de recibos/mês (300 extrações) + 4 dúvidas RAG/dia útil (22 dias = 4.400 consultas)
     custo_ext_v2 = float(por_etiqueta.loc[por_etiqueta["etiqueta"] == "eval-extracao-v2", "custo_medio_usd"].mean())
     custo_rag = float(por_etiqueta.loc[por_etiqueta["etiqueta"].str.startswith("rag"), "custo_medio_usd"].mean())
     if pd.isna(custo_ext_v2):

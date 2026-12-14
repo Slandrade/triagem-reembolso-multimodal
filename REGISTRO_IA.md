@@ -2,6 +2,9 @@
 
 Registro transparente e crítico do uso de assistentes de IA durante a construção do protótipo **Assistente Multimodal de Triagem de Reembolso de Despesas Corporativas** (Trabalho Orientado · Pós-Graduação em IA Generativa e Aplicações com LLMs — PUC Minas).
 
+**Autor:** Silas Leandro de Andrade Souza (Matrícula: 1681159)  
+**Repositório GitHub:** https://github.com/Slandrade/triagem-reembolso-multimodal
+
 | Data | Ferramenta e modo | O que pedi | O que o assistente fez bem | O que eu corrigi ou recusei |
 | --- | --- | --- | --- | --- |
 | 01/12/2026 | GitHub Copilot (Agent) | Adicionar o botão Limpar no passo 3 de `praticas/p5a_gradio_do_zero.py` (Encontro 3). | Posicionou os botões `Perguntar` e `Limpar` lado a lado em `gr.Row()` e conectou o callback sem alterar a lógica de negócio. | Nada a corrigir; testado localmente em `http://127.0.0.1:7860`. |
