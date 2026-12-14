@@ -46,7 +46,7 @@ triagem-reembolso-multimodal/
 ├── relatorio/
 │   ├── gerar_relatorio.py              # Compila o relatório técnico em PDF com diagramas e prints
 │   ├── prints/                         # Diagramas, gráficos e prints das telas
-│   └── relatorio_final.pdf             # Relatório técnico completo (6 páginas)
+│   └── relatorio_final.pdf             # Relatório técnico completo (7 páginas)
 ├── REGISTRO_IA.md                      # Registro transparente e crítico do uso de IA
 ├── Dockerfile                          # Execução opcional em contêiner
 ├── requirements.txt                    # Dependências com versões mínimas
@@ -127,7 +127,7 @@ python relatorio/gerar_relatorio.py
 - **RAG multimodal (12 perguntas sobre a política · `chunk=800`, `sobreposição=150`):**
   - Busca híbrida (RRF): **`acerto@3 = 1,00`**, **`acerto@5 = 1,00`**, **`MRR = 0,82`** (100% em perguntas literais e de tabela; 100% no top-3 em figuras e paráfrases; resposta exata `"Não encontrei essa informação nos documentos."` para pergunta fora do acervo).
 - **Custo estimado em produção (50 colaboradores · 22 dias úteis):**
-  - 300 extrações/mês + 4.400 consultas RAG/mês = **US$ 4,84/mês** (~US$ 4,57/mês usando `v1` na extração).
+  - 300 extrações/mês + 4.400 consultas RAG/mês = **US$ 5,25/mês** com busca híbrida pura e `v1` (**US$ 4,57/mês** pela média geral de consultas RAG em `avaliacao/resultados_custos.json`, ou **US$ 4,84/mês** com `v2`).
 
 ---
 
